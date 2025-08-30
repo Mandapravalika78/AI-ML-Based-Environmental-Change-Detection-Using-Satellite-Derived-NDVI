@@ -1,0 +1,2 @@
+# AI-ML-Based-Environmental-Change-Detection-Using-Satellite-Derived-NDVI
+Environmental degradation from deforestation, urbanization, and climate change threatens ecosystems. This project uses satellite imagery and NDVI to monitor vegetation health. NDVI, derived from satellite data, enables efficient, cost-effective monitoring of large areas, detecting early signs of degradation and supporting conservation efforts.
